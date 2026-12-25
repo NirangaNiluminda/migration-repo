@@ -9,5 +9,5 @@
     <include file="migrations/001-create-authors.xml" relativeToChangelogFile="true"/>
     <include file="migrations/002-create-books.xml" relativeToChangelogFile="true"/>
     <include file="migrations/003-dev-sample-data.xml" relativeToChangelogFile="true"/>
-
+    <include file="migrations/004-create-loans.xml" relativeToChangelogFile="true"/>
 </databaseChangeLog>
