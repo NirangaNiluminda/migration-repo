@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="002-create-books" author="niranga" context="dev, stg, prod">
+        <sql>
+            CREATE TABLE books (
+                id        INT AUTO_INCREMENT PRIMARY KEY,
+                title     VARCHAR(200) NOT NULL,
+                author_id INT NOT NULL,
+                FOREIGN KEY (author_id) REFERENCES authors (id)
+            );
+        </sql>
+        <rollback>DROP TABLE books;</rollback>
+    </changeSet>
+
+</databaseChangeLog>
