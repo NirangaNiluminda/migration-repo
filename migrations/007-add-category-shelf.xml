@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- THE HIDDEN MISTAKE: only "dev" gets this column. -->
+    <changeSet id="007-add-category-shelf" author="niranga" context="dev">
+        <sql>ALTER TABLE categories ADD COLUMN shelf VARCHAR(20) NULL;</sql>
+        <rollback>ALTER TABLE categories DROP COLUMN shelf;</rollback>
+    </changeSet>
+
+</databaseChangeLog>
