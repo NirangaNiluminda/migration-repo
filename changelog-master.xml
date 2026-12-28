@@ -10,4 +10,5 @@
     <include file="migrations/002-create-books.xml" relativeToChangelogFile="true"/>
     <include file="migrations/003-dev-sample-data.xml" relativeToChangelogFile="true"/>
     <include file="migrations/004-create-loans.xml" relativeToChangelogFile="true"/>
+    <include file="migrations/005-add-book-isbn.xml" relativeToChangelogFile="true"/>
 </databaseChangeLog>
